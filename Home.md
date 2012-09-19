@@ -1,1 +1,1 @@
-Welcome to the applifry wiki! It's going to be a while before this is readable. In the meantime, please check out the [[Pages]] tab above to see what pages have been added so far.
+Welcome to the applifry wiki! It's going to be a while before this is readable. In the meantime, please check out the [Pages](_pages) tab above to see what pages have been added so far.
