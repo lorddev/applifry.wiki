@@ -1,0 +1,1 @@
+Please refer to the [CSW](http://lorddev.github.com/coding-standards/) for our standards and best practices, and please add some content over there as well.
