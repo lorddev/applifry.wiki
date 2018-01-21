@@ -8,7 +8,7 @@ To maintain the community control of Applifry, sponsors will not identified on t
 At the end of every month, sponsorship funds received will be totalled. The following will be deducted:
 
 1. PayPal fees (which will be disclosed in a Google spreadsheet).
-2. Hosting costs, which we will try to keep down be being a lightweight site, and will also be disclosed in a Google spreadsheet.
+2. Hosting costs, which we will try to keep down by being a lightweight site, and will also be disclosed in a Google spreadsheet.
 
 If there's anything left, it will **ALL** be dispersed equally to the **top 5** contributors of the previous 8 week period. This helps us deal with the fact that GitHub's graphs go by week or all-time, and not by month and ensures that anything that happened between day 28 and day 31 doesn't get overlooked. It also ensures that a significant commit during one month will be rewarded over two months rather than just one.
 
